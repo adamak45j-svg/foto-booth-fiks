@@ -87,27 +87,9 @@
       borderStyle: 'fuzzy-dots', pattern: 'polka-spots', motif: 'closet-doors',
       font: 'Fredoka', headerText: 'LAUGH FLOOR', footerText: 'DOOR #2319', emoji: '🚪'
     },
-    {
-      id: 'jade-dragon-dojo', name: 'Jade Dragon Dojo', inspired: 'Kung Fu Panda Vibe', category: 'animation',
-      tags: 'kung fu panda dojo bamboo lantern scroll',
-      bg: ['#F5E4C3', '#E8C58E'], accent: '#C92A2A', secondary: '#2D6A4F', textColor: '#3A2318',
-      borderStyle: 'bamboo-frame', pattern: 'ink-clouds', motif: 'lanterns',
-      font: 'Playfair Display', headerText: 'DRAGON WARRIOR', footerText: 'JADE DOJO', emoji: '🐼'
-    },
-    {
-      id: 'safari-sunset-squad', name: 'Safari Sunset Squad', inspired: 'Madagascar Vibe', category: 'animation',
-      tags: 'madagascar safari jungle zebra tropical',
-      bg: ['#FFB443', '#FF784F'], accent: '#2D6A4F', secondary: '#261C15', textColor: '#261C15',
-      borderStyle: 'zebra-trim', pattern: 'tropical-leaves', motif: 'palm-leaves',
-      font: 'Fredoka', headerText: 'MOVE IT! 🌴', footerText: 'SAFARI CREW', emoji: '🦁'
-    },
-    {
-      id: 'enchanted-swamp-tale', name: 'Storybook Fairytale', inspired: 'Shrek Vibe', category: 'animation',
-      tags: 'shrek fairytale storybook forest green castle',
-      bg: ['#A3D977', '#6AB04C'], accent: '#FFF0B3', secondary: '#6D4C41', textColor: '#243B1B',
-      borderStyle: 'wood-sign', pattern: 'clover', motif: 'storybook-crest',
-      font: 'Playfair Display', headerText: 'ONCE UPON A SNAP', footerText: 'FAR FAR AWAY', emoji: '🏰'
-    },
+    ,
+    ,
+    ,
     {
       id: 'ice-crystal-palace', name: 'Ice Crystal Palace', inspired: 'Frozen Vibe', category: 'animation',
       tags: 'frozen ice snow crystal winter aurora blue',
@@ -115,41 +97,11 @@
       borderStyle: 'frost-glow', pattern: 'snowflakes', motif: 'ice-crystals',
       font: 'Playfair Display', headerText: 'CRYSTAL MAGIC', footerText: 'WINTER PALACE', emoji: '❄️', trending: true
     },
-    {
-      id: 'metro-critter-city', name: 'Metro Critter City', inspired: 'Zootopia Vibe', category: 'animation',
-      tags: 'zootopia city skyline paw pastel badge',
-      bg: ['#A8E6CF', '#FFD3B6'], accent: '#FF8B94', secondary: '#4A5568', textColor: '#2D3748',
-      borderStyle: 'city-stripe', pattern: 'paw-prints', motif: 'skyline-badge',
-      font: 'Fredoka', headerText: 'ANYONE CAN SHINE', footerText: 'CRITTER METRO', emoji: '🐾'
-    },
-    {
-      id: 'villain-gadget-lab', name: 'Gadget Lab Blueprint', inspired: 'Despicable Me Vibe', category: 'animation',
-      tags: 'despicable me blueprint gears yellow black lab',
-      bg: ['#2C303D', '#434A5E'], accent: '#FFD43B', secondary: '#74C0FC', textColor: '#FFF9DB',
-      borderStyle: 'hazard-stripe', pattern: 'blueprint-grid', motif: 'gears',
-      font: 'Space Mono', headerText: 'SECRET LAB #01', footerText: 'MEGA GADGET', emoji: '⚙️'
-    },
-    {
-      id: 'viking-sky-dragon', name: 'Night Sky Dragon', inspired: 'How to Train Your Dragon Vibe', category: 'animation',
-      tags: 'how to train your dragon night scales nordic viking',
-      bg: ['#131B2E', '#243B55'], accent: '#64DFDF', secondary: '#FF9E44', textColor: '#E6F4F1',
-      borderStyle: 'dragon-scales', pattern: 'starfield', motif: 'dragon-wings',
-      font: 'Playfair Display', headerText: 'SKY RIDERS', footerText: 'DRAGON FLIGHT', emoji: '🐉'
-    },
-    {
-      id: 'heroic-family-shield', name: 'Super Family Shield', inspired: 'The Incredibles Vibe', category: 'animation',
-      tags: 'incredibles superhero red gold retro midcentury',
-      bg: ['#C9182B', '#8F0F1E'], accent: '#FFD166', secondary: '#1D1E2C', textColor: '#FFFFFF',
-      borderStyle: 'atomic-retro', pattern: 'diagonal-stripes', motif: 'hero-emblem',
-      font: 'Fredoka', headerText: 'SUPER SQUAD', footerText: 'HERO MODE ON', emoji: '🦸'
-    },
-    {
-      id: 'solar-bot-cosmos', name: 'Solar Bot Cosmos', inspired: 'WALL-E Vibe', category: 'animation',
-      tags: 'wall-e robot space solar plant stars',
-      bg: ['#1C2238', '#3B425E'], accent: '#F4A261', secondary: '#70E000', textColor: '#FAF0CA',
-      borderStyle: 'rivet-metal', pattern: 'starfield', motif: 'sprout-bot',
-      font: 'Space Mono', headerText: 'DIRECTIVE: SMILE', footerText: 'SOLAR BOT', emoji: '🌱'
-    },
+    ,
+    ,
+    ,
+    ,
+    ,
     {
       id: 'fiesta-marigold-night', name: 'Fiesta Marigold Night', inspired: 'Coco Vibe', category: 'animation',
       tags: 'coco marigold fiesta papel picado guitar',
@@ -157,20 +109,8 @@
       borderStyle: 'papel-picado', pattern: 'marigold-petals', motif: 'fiesta-banner',
       font: 'Playfair Display', headerText: 'REMEMBER THIS!', footerText: 'MARIGOLD NIGHT', emoji: '🎸', isNew: true
     },
-    {
-      id: 'parisian-bistro-chef', name: 'Parisian Bistro Chef', inspired: 'Ratatouille Vibe', category: 'animation',
-      tags: 'ratatouille paris bistro gingham chef',
-      bg: ['#FFF6EA', '#FFE4D1'], accent: '#D62828', secondary: '#1D3557', textColor: '#2B2118',
-      borderStyle: 'gingham-red', pattern: 'tiny-sparkles', motif: 'chef-paris',
-      font: 'Playfair Display', headerText: 'BON APPÉTIT!', footerText: 'LE PETIT STUDIO', emoji: '🥐'
-    },
-    {
-      id: 'aloha-ohana-hibiscus', name: 'Aloha Hibiscus Wave', inspired: 'Lilo & Stitch Vibe', category: 'animation',
-      tags: 'lilo stitch aloha ohana hibiscus tropical beach',
-      bg: ['#48CAE4', '#0096C7'], accent: '#FF6B9D', secondary: '#FFD166', textColor: '#FFFFFF',
-      borderStyle: 'surf-stripe', pattern: 'waves', motif: 'hibiscus',
-      font: 'Fredoka', headerText: 'ALOHA OHANA 🌺', footerText: 'ISLAND VIBES', emoji: '🌺'
-    },
+    ,
+    ,
 
     // ==================== B. CARTOON & CUTE CHARACTERS (18) ====================
     {
@@ -236,69 +176,15 @@
       borderStyle: 'zigzag-bolt', pattern: 'lightning-bolts', motif: 'electric-cheeks',
       font: 'Fredoka', headerText: 'PIKA SPARK ⚡', footerText: 'VOLT CUTIE', emoji: '⚡', isNew: true
     },
-    {
-      id: 'rainy-pond-froggy', name: 'Rainy Pond Froggy', inspired: 'Keroppi Vibe', category: 'cartoon',
-      tags: 'keroppi frog green stripes lily pad cute',
-      bg: ['#C4F5B8', '#E9FFE3'], accent: '#40B549', secondary: '#FF758F', textColor: '#1E5622',
-      borderStyle: 'candy-stripe', pattern: 'lily-pads', motif: 'froggy-bow',
-      font: 'Fredoka', headerText: 'RIBBIT SMILE 🐸', footerText: 'RAINY POND', emoji: '🐸'
-    },
-    {
-      id: 'rainbow-belly-clouds', name: 'Rainbow Belly Clouds', inspired: 'Care Bears Vibe', category: 'cartoon',
-      tags: 'care bears rainbow pastel clouds heart',
-      bg: ['#FFE2F5', '#DDF3FF'], accent: '#FF7EB6', secondary: '#FFD166', textColor: '#5B3A70',
-      borderStyle: 'rainbow-band', pattern: 'clouds', motif: 'rainbow-heart',
-      font: 'Fredoka', headerText: 'SHARE THE LOVE', footerText: 'CLOUDLAND', emoji: '🌈'
-    },
-    {
-      id: 'comic-beagle-house', name: 'Comic Beagle Strip', inspired: 'Snoopy Vibe', category: 'cartoon',
-      tags: 'snoopy comic beagle doghouse classic monochrome',
-      bg: ['#FFFDF7', '#F4EFE6'], accent: '#D62828', secondary: '#1D1D1F', textColor: '#1D1D1F',
-      borderStyle: 'comic-ink', pattern: 'comic-dots', motif: 'beagle-roof',
-      font: 'Space Mono', headerText: 'SUNDAY COMIC', footerText: 'GOOD GRIEF!', emoji: '🐶'
-    },
-    {
-      id: 'lasagna-monday-strip', name: 'Tabby Cat Mondays', inspired: 'Garfield Vibe', category: 'cartoon',
-      tags: 'garfield orange cat comic monday lasagna',
-      bg: ['#FFB347', '#FFD580'], accent: '#D9480F', secondary: '#2B2118', textColor: '#2B2118',
-      borderStyle: 'comic-ink', pattern: 'tabby-stripes', motif: 'comic-bubble',
-      font: 'Fredoka', headerText: 'HAPPY MOOD!', footerText: 'TABBY STRIP', emoji: '🧡'
-    },
-    {
-      id: 'stacked-cozy-bears', name: 'Stacked Cozy Bears', inspired: 'We Bare Bears Vibe', category: 'cartoon',
-      tags: 'we bare bears cozy coffee boba pastel stack',
-      bg: ['#FFF7ED', '#EEDCC8'], accent: '#8B5E3C', secondary: '#5FA8D3', textColor: '#3D2B1F',
-      borderStyle: 'tricolor-bear', pattern: 'tiny-sparkles', motif: 'bear-stack',
-      font: 'Fredoka', headerText: 'BEAR BESTIES', footerText: 'BOBA & CHILL', emoji: '🐻'
-    },
-    {
-      id: 'candy-pixel-sword', name: 'Candy Pixel Kingdom', inspired: 'Adventure Time Vibe', category: 'cartoon',
-      tags: 'adventure time candy kingdom pastel green sky',
-      bg: ['#9BF6FF', '#CAFFBF'], accent: '#FF70A6', secondary: '#FFD670', textColor: '#233D4D',
-      borderStyle: 'pixel-border', pattern: 'clouds', motif: 'candy-crown',
-      font: 'Fredoka', headerText: 'ADVENTURE TIME!', footerText: 'CANDY LAND', emoji: '🗡️'
-    },
-    {
-      id: 'classic-chase-cheese', name: 'Classic Chase Cheese', inspired: 'Tom and Jerry Vibe', category: 'cartoon',
-      tags: 'tom and jerry cheese slapstick vintage cartoon',
-      bg: ['#FFE066', '#FFC93C'], accent: '#4A6FA5', secondary: '#C8553D', textColor: '#3D2C1D',
-      borderStyle: 'swiss-cheese', pattern: 'cheese-holes', motif: 'slapstick-burst',
-      font: 'Fredoka', headerText: 'SAY CHEESE!', footerText: 'CLASSIC CHASE', emoji: '🧀'
-    },
-    {
-      id: 'chemical-sugar-trio', name: 'Sugar Spice Trio', inspired: 'Powerpuff Girls Vibe', category: 'cartoon',
-      tags: 'powerpuff girls pink blue green hearts pastel',
-      bg: ['#FFD9EC', '#D6F0FF'], accent: '#FF4F9A', secondary: '#6BCB77', textColor: '#3C1E4E',
-      borderStyle: 'trio-stripes', pattern: 'hearts-burst', motif: 'power-hearts',
-      font: 'Fredoka', headerText: 'SAVING THE DAY!', footerText: 'SUGAR & SPICE', emoji: '💖'
-    },
-    {
-      id: 'muddy-puddle-pastel', name: 'Sunny Puddle Pastel', inspired: 'Peppa Pig Vibe', category: 'cartoon',
-      tags: 'peppa pig pink sunny cute puddles playful',
-      bg: ['#FFD1E3', '#BCE7FF'], accent: '#FF6B9D', secondary: '#FFD15C', textColor: '#5C2340',
-      borderStyle: 'bouncy-dots', pattern: 'raindrops', motif: 'sunny-hill',
-      font: 'Fredoka', headerText: 'JUMP IN PUDDLES', footerText: 'SUNNY DAY', emoji: '🐷'
-    },
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
 
     // ==================== C. ANIME STYLE (13) ====================
     {
@@ -336,13 +222,7 @@
       borderStyle: 'art-deco-gold', pattern: 'diamond-grid', motif: 'spy-star',
       font: 'Playfair Display', headerText: 'OPERATION: SMILE', footerText: 'STELLA STAR', emoji: '🕵️'
     },
-    {
-      id: 'super-aura-ki', name: 'Super Aura Ki', inspired: 'Dragon Ball Vibe', category: 'anime',
-      tags: 'dragon ball anime orange blue golden aura stars',
-      bg: ['#FF6D00', '#1E3A8A'], accent: '#FFD60A', secondary: '#FFFFFF', textColor: '#FFFFFF',
-      borderStyle: 'energy-frame', pattern: 'speed-lines', motif: 'star-orb',
-      font: 'Fredoka', headerText: 'POWER LEVEL 9000+', footerText: 'SUPER AURA', emoji: '🐉'
-    },
+    ,
     {
       id: 'cosmic-crescent-guardian', name: 'Cosmic Crescent Moon', inspired: 'Sailor Moon Vibe', category: 'anime',
       tags: 'sailor moon magical girl crescent moon pink stars',
@@ -357,41 +237,11 @@
       borderStyle: 'botanical-thin', pattern: 'clover', motif: 'soot-leaves',
       font: 'Caveat', headerText: 'Whispers of the Forest', footerText: 'MEADOW SPIRIT', emoji: '🌿', isNew: true
     },
-    {
-      id: 'chibi-sparkle-manga', name: 'Cute Chibi Manga', inspired: 'Cute Chibi Anime', category: 'anime',
-      tags: 'cute chibi anime pastel screentone sparkles manga',
-      bg: ['#FFE0F0', '#E8E0FF'], accent: '#FF6BA8', secondary: '#6CC4FF', textColor: '#4A2B5E',
-      borderStyle: 'manga-panel', pattern: 'halftone-pastel', motif: 'chibi-sparkles',
-      font: 'Fredoka', headerText: 'KAWAII DESU! ✨', footerText: 'CHIBI STUDIO', emoji: '🍡'
-    },
-    {
-      id: 'shoujo-blossom-couple', name: 'Shoujo Blossom Couple', inspired: 'Anime Couple', category: 'anime',
-      tags: 'anime couple romance shoujo rose petals sakura',
-      bg: ['#FFD2E2', '#FFC4D6'], accent: '#E63973', secondary: '#FFFDF9', textColor: '#691837',
-      borderStyle: 'double-hairline', pattern: 'sakura-petals', motif: 'manga-sparkles',
-      font: 'Playfair Display', headerText: 'DESTINY MOMENT', footerText: 'SHOUJO ROMANCE', emoji: '💞'
-    },
-    {
-      id: 'sakura-academy-notebook', name: 'Sakura High Notebook', inspired: 'Anime School', category: 'anime',
-      tags: 'anime school notebook sakura memories student',
-      bg: ['#FFFDF5', '#F7F3E3'], accent: '#FF7597', secondary: '#3D5A80', textColor: '#293241',
-      borderStyle: 'notebook-ruled', pattern: 'sakura-petals', motif: 'school-stamp',
-      font: 'Caveat', headerText: 'After School Club ♡', footerText: 'CLASS MEMORIES', emoji: '🏫'
-    },
-    {
-      id: 'manga-besties-panel', name: 'Manga Besties Panel', inspired: 'Anime Best Friends', category: 'anime',
-      tags: 'anime best friends manga panel halftone bff',
-      bg: ['#FFFFFF', '#F2F4F8'], accent: '#111827', secondary: '#FF4D8D', textColor: '#111827',
-      borderStyle: 'manga-ink-heavy', pattern: 'speed-lines', motif: 'manga-sfx',
-      font: 'Fredoka', headerText: 'BESTIES!! ★', footerText: 'VOL. 01 CHAPTER 1', emoji: '💬'
-    },
-    {
-      id: 'neon-cyber-tokyo', name: 'Neon Cyber Tokyo', inspired: 'Cyberpunk Anime', category: 'anime',
-      tags: 'anime neon cyber tokyo magenta cyan futuristic',
-      bg: ['#120D26', '#211342'], accent: '#FF2A85', secondary: '#05D9E8', textColor: '#FFFFFF',
-      borderStyle: 'cyber-brackets', pattern: 'grid-cyber', motif: 'cyber-hud',
-      font: 'Space Mono', headerText: 'NEO TOKYO // 2099', footerText: 'CYBER SNAP', emoji: '🌆'
-    },
+    ,
+    ,
+    ,
+    ,
+    ,
 
     // ==================== D. AESTHETIC & INSTAGRAM (18) ====================
     {
@@ -422,13 +272,7 @@
       borderStyle: 'film-sprockets', pattern: 'film-grain', motif: 'film-numbers',
       font: 'Space Mono', headerText: 'KODAK PORTRA 400', footerText: '35MM ANALOG', emoji: '🎞️', trending: true
     },
-    {
-      id: 'retro-90s-memphis', name: 'Retro 90s VHS', inspired: 'Retro 90s', category: 'aesthetic',
-      tags: 'retro 90s memphis vhs teal purple yellow',
-      bg: ['#3B1D6E', '#1F9E9C'], accent: '#FFE66D', secondary: '#FF6B9D', textColor: '#FFFFFF',
-      borderStyle: 'memphis-border', pattern: 'memphis-shapes', motif: 'vhs-rec',
-      font: 'Space Mono', headerText: 'PLAY ▶ 1998', footerText: '90s REWIND', emoji: '📼'
-    },
+    ,
     {
       id: 'y2k-chrome-butterfly', name: 'Y2K Chrome Heart', inspired: 'Y2K Aesthetic', category: 'aesthetic',
       tags: 'y2k chrome silver holographic butterfly stars 2000s',
@@ -436,62 +280,14 @@
       borderStyle: 'chrome-bevel', pattern: 'y2k-stars', motif: 'y2k-chrome',
       font: 'Fredoka', headerText: '★ Y2K ANGEL ★', footerText: 'CYBER 2000', emoji: '💿', trending: true
     },
-    {
-      id: 'soft-pastel-gradient', name: 'Soft Pastel Aura', inspired: 'Soft Pastel', category: 'aesthetic',
-      tags: 'soft pastel gradient dreamy peach lavender sky',
-      bg: ['#FFDCEB', '#DCEBFF'], accent: '#9B72FF', secondary: '#FF85B3', textColor: '#432D6B',
-      borderStyle: 'soft-glow', pattern: 'tiny-sparkles', motif: 'pastel-stars',
-      font: 'Playfair Display', headerText: 'dreamy glow', footerText: 'PASTEL DIARY', emoji: '🧁'
-    },
-    {
-      id: 'classic-polaroid-print', name: 'Classic Polaroid', inspired: 'Polaroid', category: 'aesthetic',
-      tags: 'polaroid instant white frame minimal handwritten',
-      bg: ['#FAFAFA', '#F2F0EC'], accent: '#2E2E2E', secondary: '#FF6BA8', textColor: '#2B2B2B',
-      borderStyle: 'polaroid-thick', pattern: 'none', motif: 'polaroid-doodle',
-      font: 'Caveat', headerText: '', footerText: 'captured forever ♡', emoji: '🖼️'
-    },
-    {
-      id: 'minimalist-white-gallery', name: 'Minimalist White', inspired: 'Minimalist White', category: 'aesthetic',
-      tags: 'minimalist white clean modern gallery aesthetic',
-      bg: ['#FFFFFF', '#FFFFFF'], accent: '#111111', secondary: '#D4AF37', textColor: '#111111',
-      borderStyle: 'gallery-hairline', pattern: 'none', motif: 'minimal-corners',
-      font: 'Playfair Display', headerText: 'ATELIER', footerText: 'COLLECTION NO. 1', emoji: '🤍'
-    },
-    {
-      id: 'romantic-rose-couple', name: 'Romantic Rose Couple', inspired: 'Romantic Couple', category: 'aesthetic',
-      tags: 'romantic couple roses love burgundy blush',
-      bg: ['#FCE8ED', '#F8D4DF'], accent: '#9D174D', secondary: '#D97706', textColor: '#6B1237',
-      borderStyle: 'double-hairline', pattern: 'rose-petals', motif: 'wax-seal',
-      font: 'Playfair Display', headerText: 'always & forever', footerText: 'OUR LOVE STORY', emoji: '🌹'
-    },
-    {
-      id: 'dark-academia-parchment', name: 'Dark Academia', inspired: 'Dark Academia', category: 'aesthetic',
-      tags: 'dark academia vintage library parchment brown gold',
-      bg: ['#2C2119', '#3E2F23'], accent: '#D4A373', secondary: '#FEFAE0', textColor: '#F5EBDD',
-      borderStyle: 'art-deco-gold', pattern: 'parchment-grain', motif: 'botanical-gold',
-      font: 'Playfair Display', headerText: 'CARPE DIEM', footerText: 'EX LIBRIS', emoji: '📜'
-    },
-    {
-      id: 'blue-sky-daydream', name: 'Blue Sky Daydream', inspired: 'Blue Sky', category: 'aesthetic',
-      tags: 'blue sky clouds daydream aesthetic bright',
-      bg: ['#74C0FC', '#B5E2FF'], accent: '#FFFFFF', secondary: '#FFD43B', textColor: '#104473',
-      borderStyle: 'cloud-puff', pattern: 'clouds', motif: 'paper-plane',
-      font: 'Fredoka', headerText: 'BLUE SKY MOOD', footerText: 'HEAD IN CLOUDS', emoji: '🌤️'
-    },
-    {
-      id: 'purple-dream-aura', name: 'Purple Dream Aura', inspired: 'Purple Dream', category: 'aesthetic',
-      tags: 'purple dream lavender violet moon sparkles',
-      bg: ['#DFC5FF', '#A78BFA'], accent: '#FFFFFF', secondary: '#FDE047', textColor: '#3B1E6D',
-      borderStyle: 'celestial-gold', pattern: 'starfield', motif: 'crescent-wand',
-      font: 'Playfair Display', headerText: 'lavender haze', footerText: 'PURPLE DREAM', emoji: '🔮'
-    },
-    {
-      id: 'botanical-flower-garden', name: 'Flower Garden', inspired: 'Flower Garden', category: 'aesthetic',
-      tags: 'flower garden floral daisy botanical spring',
-      bg: ['#FFF9F0', '#E8F7E5'], accent: '#E86A92', secondary: '#52B788', textColor: '#2D4A36',
-      borderStyle: 'botanical-thin', pattern: 'wildflowers', motif: 'flower-wreath',
-      font: 'Caveat', headerText: 'Bloom & Smile', footerText: 'SECRET GARDEN', emoji: '🌼'
-    },
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
     {
       id: 'iridescent-butterfly', name: 'Iridescent Butterfly', inspired: 'Butterfly Aesthetic', category: 'aesthetic',
       tags: 'butterfly pastel fairy lavender wings sparkles',
@@ -506,20 +302,8 @@
       borderStyle: 'double-hairline', pattern: 'sakura-petals', motif: 'sakura-branch',
       font: 'Playfair Display', headerText: 'SAKURA SEASON', footerText: 'SPRING PETALS', emoji: '🌸', trending: true
     },
-    {
-      id: 'golden-hour-sunset', name: 'Golden Hour Sunset', inspired: 'Sunset Aesthetic', category: 'aesthetic',
-      tags: 'sunset golden hour orange pink peach warm sky',
-      bg: ['#FF9E7D', '#FF758F'], accent: '#FFF3B0', secondary: '#7209B7', textColor: '#FFFFFF',
-      borderStyle: 'soft-glow', pattern: 'sunbeams', motif: 'sunset-sun',
-      font: 'Playfair Display', headerText: 'GOLDEN HOUR', footerText: 'CHASING SUNSETS', emoji: '🌅'
-    },
-    {
-      id: 'soft-cloudy-day', name: 'Cozy Cloudy Day', inspired: 'Cloudy Day', category: 'aesthetic',
-      tags: 'cloudy day cozy periwinkle pastel rain clouds',
-      bg: ['#D8E2F3', '#ECEFF7'], accent: '#5C7AEA', secondary: '#FFFFFF', textColor: '#2F3E66',
-      borderStyle: 'cloud-puff', pattern: 'raindrops', motif: 'cozy-clouds',
-      font: 'Caveat', headerText: 'Cozy Cloudy Vibes', footerText: 'SLOW DAYS', emoji: '🌧️'
-    },
+    ,
+    ,
     {
       id: 'mon-sketch-studio', name: 'Mono Sketch Booth', inspired: 'Mon Booth Sketch Vibe', category: 'aesthetic',
       tags: 'monbooth sketch pencil ink monochrome korean aesthetic',
@@ -599,55 +383,13 @@
       borderStyle: 'checkered-pop', pattern: 'smiley-dots', motif: 'bff-badges',
       font: 'Fredoka', headerText: 'BESTIE 4EVER ★', footerText: 'NO BAD VIBES', emoji: '🫶'
     },
-    {
-      id: 'funny-faces-comic', name: 'Funny Faces Comic', inspired: 'Funny Faces', category: 'friendship',
-      tags: 'funny faces silly comic starburst expressions',
-      bg: ['#FFE066', '#70D6FF'], accent: '#FF4D6D', secondary: '#1D1D1F', textColor: '#1D1D1F',
-      borderStyle: 'comic-ink', pattern: 'comic-dots', motif: 'slapstick-burst',
-      font: 'Fredoka', headerText: 'SILLY MODE!! 🤪', footerText: 'FUNNY FACES', emoji: '🤪'
-    },
-    {
-      id: 'crazy-expressions-glitch', name: 'Crazy Expressions Pop', inspired: 'Crazy Expressions', category: 'friendship',
-      tags: 'crazy expressions neon glitch wild party',
-      bg: ['#18122B', '#393053'], accent: '#00F5D4', secondary: '#FF2A85', textColor: '#FFFFFF',
-      borderStyle: 'neon-double', pattern: 'lightning-bolts', motif: 'cyber-hud',
-      font: 'Space Mono', headerText: 'WILD & CRAZY!!', footerText: 'MEME MATERIAL', emoji: '😜'
-    },
-    {
-      id: 'four-seasons-quartet', name: 'Four Seasons Quartet', inspired: 'Four Seasons', category: 'friendship',
-      tags: 'four seasons spring summer autumn winter nature',
-      bg: ['#FFF7EC', '#EBF7FF'], accent: '#EC4899', secondary: '#F59E0B', textColor: '#1E293B',
-      borderStyle: 'seasons-quad', pattern: 'tiny-sparkles', motif: 'seasons-icons',
-      font: 'Playfair Display', headerText: 'ALL FOUR SEASONS', footerText: 'YEAR ROUND JOY', emoji: '🍂'
-    },
-    {
-      id: 'merry-christmas-cozy', name: 'Cozy Christmas', inspired: 'Christmas', category: 'friendship',
-      tags: 'christmas xmas holiday santa snow candy cane',
-      bg: ['#B91C1C', '#166534'], accent: '#FDE047', secondary: '#FFFFFF', textColor: '#FFFFFF',
-      borderStyle: 'candy-cane', pattern: 'snowflakes', motif: 'holly-lights',
-      font: 'Playfair Display', headerText: 'MERRY CHRISTMAS', footerText: 'HOLIDAY MAGIC', emoji: '🎄'
-    },
-    {
-      id: 'spooky-cute-halloween', name: 'Spooky Cute Halloween', inspired: 'Halloween', category: 'friendship',
-      tags: 'halloween spooky cute ghost pumpkin purple orange',
-      bg: ['#2E1065', '#4C1D95'], accent: '#FB923C', secondary: '#A3E635', textColor: '#FFF7ED',
-      borderStyle: 'goth-lace', pattern: 'spooky-bats', motif: 'pumpkin-ghost',
-      font: 'Fredoka', headerText: 'BOO! CUTIE 👻', footerText: 'SPOOKY NIGHT', emoji: '🎃'
-    },
-    {
-      id: 'valentines-sweetheart', name: 'Valentine Sweetheart', inspired: "Valentine's Day", category: 'friendship',
-      tags: 'valentine love hearts pink red romance',
-      bg: ['#FFE4EC', '#FFB3C6'], accent: '#E11D48', secondary: '#FFFFFF', textColor: '#881337',
-      borderStyle: 'scallop-lace', pattern: 'polka-hearts', motif: 'couple-hearts',
-      font: 'Playfair Display', headerText: 'BE MY VALENTINE', footerText: 'WITH LOVE ♡', emoji: '💘'
-    },
-    {
-      id: 'midnight-new-year', name: 'Midnight New Year', inspired: 'New Year', category: 'friendship',
-      tags: 'new year fireworks gold champagne party',
-      bg: ['#0F172A', '#1E293B'], accent: '#FACC15', secondary: '#E2E8F0', textColor: '#FEF9C3',
-      borderStyle: 'art-deco-gold', pattern: 'fireworks', motif: 'champagne-stars',
-      font: 'Playfair Display', headerText: 'HAPPY NEW YEAR!', footerText: 'CHEERS TO 2026', emoji: '🎆'
-    },
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
+    ,
 
     // ==================== F. GAMING & POP CULTURE (10) ====================
     {
@@ -678,34 +420,10 @@
       borderStyle: 'mecha-bevel', pattern: 'starfield', motif: 'planets-rocket',
       font: 'Space Mono', headerText: 'GALAXY MISSION', footerText: 'STAR VOYAGER', emoji: '🪐'
     },
-    {
-      id: 'grand-prix-checkered', name: 'Grand Prix Checkered', inspired: 'Racing Cars', category: 'gaming',
-      tags: 'racing cars grand prix checkered speed',
-      bg: ['#18181B', '#3F3F46'], accent: '#EF4444', secondary: '#FFFFFF', textColor: '#FFFFFF',
-      borderStyle: 'racing-curb', pattern: 'checkered-subtle', motif: 'checkered-flags',
-      font: 'Space Mono', headerText: 'GRAND PRIX', footerText: 'POLE POSITION', emoji: '🏁'
-    },
-    {
-      id: 'enchanted-castle-crest', name: 'Fantasy Kingdom Crest', inspired: 'Fantasy Kingdom', category: 'gaming',
-      tags: 'fantasy kingdom castle magic crown royal',
-      bg: ['#4C1D95', '#7E22CE'], accent: '#FDE047', secondary: '#93C5FD', textColor: '#FEF9C3',
-      borderStyle: 'art-deco-gold', pattern: 'starfield', motif: 'storybook-crest',
-      font: 'Playfair Display', headerText: 'ROYAL KINGDOM', footerText: 'MAGIC REALM', emoji: '👑'
-    },
-    {
-      id: 'jurassic-dino-roar', name: 'Jurassic Dino World', inspired: 'Dinosaur World', category: 'gaming',
-      tags: 'dinosaur world jurassic dino jungle footprints',
-      bg: ['#365314', '#4D7C0F'], accent: '#F59E0B', secondary: '#FDE68A', textColor: '#FEF9C3',
-      borderStyle: 'wood-sign', pattern: 'tropical-leaves', motif: 'dino-tracks',
-      font: 'Fredoka', headerText: 'DINO ROAR! 🦖', footerText: 'JURASSIC PARKA', emoji: '🦖'
-    },
-    {
-      id: 'friendly-bot-factory', name: 'Friendly Bot Factory', inspired: 'Robot World', category: 'gaming',
-      tags: 'robot world steel gears bolts sci-fi',
-      bg: ['#334155', '#64748B'], accent: '#38BDF8', secondary: '#FACC15', textColor: '#F8FAFC',
-      borderStyle: 'rivet-metal', pattern: 'circuit', motif: 'gears',
-      font: 'Space Mono', headerText: 'BEEP BOOP :)', footerText: 'BOT FACTORY', emoji: '🤖'
-    },
+    ,
+    ,
+    ,
+    ,
     {
       id: 'arcade-retro-cabinet', name: '8-Bit Arcade Cabinet', inspired: 'Arcade Retro', category: 'gaming',
       tags: 'arcade retro 8-bit neon pixel game over',
